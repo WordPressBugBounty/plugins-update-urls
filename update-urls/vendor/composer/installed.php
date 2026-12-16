@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'kaizencoders/update-urls',
-        'pretty_version' => '1.5.4',
-        'version' => '1.5.4.0',
-        'reference' => '9fe21c3dd30983f5157f7459dffc1788e8c2183a',
+        'pretty_version' => '1.5.5',
+        'version' => '1.5.5.0',
+        'reference' => '51487959f71b5cbaec23609f0d102c6392b12b12',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'kaizencoders/update-urls' => array(
-            'pretty_version' => '1.5.4',
-            'version' => '1.5.4.0',
-            'reference' => '9fe21c3dd30983f5157f7459dffc1788e8c2183a',
+            'pretty_version' => '1.5.5',
+            'version' => '1.5.5.0',
+            'reference' => '51487959f71b5cbaec23609f0d102c6392b12b12',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

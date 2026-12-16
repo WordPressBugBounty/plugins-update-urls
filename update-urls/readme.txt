@@ -3,9 +3,9 @@ Contributors: kaizencoders, mikeatkaizencoders
 Tags: search replace database, migration, update database urls, search replace, search and replace
 Requires at least: 5.0.0
 Author URI: https://www.kaizencoders.com/
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 1.5.4
+Stable tag: 1.5.5
 License: GPL-3.0+
 License URI: http://www.gnu.org/licenses
 
@@ -20,6 +20,10 @@ Quick and Easy way to search all URLS, Content and replace them with new links a
 > So, if you are already using Velvet Blues Update URLS plugin, simply download this plugin and start using it.
 
 If you move your WordPress website to a new domain name, you will find that internal links to pages and references to images are not updated. Instead, these links and references will point to your old domain name. This plugin fixes that problem by helping you change old urls and links in your website.
+
+#### Watch the Update URLS Free + PRO Walkthrough
+
+https://www.youtube.com/watch?v=uN-rj1VwvAg
 
 === Features ===
 
@@ -130,11 +134,15 @@ Make sure that the plugin is activated and that you are an administrator level u
 
 == Upgrade Notice ==
 
-= 1.5.4 =
+= 1.5.5 =
 
 * New version of Update URLS with new features, improvements and bug fixes. Please update to the latest version to get the best experience. Learn more about the new features and improvements in the [changelog](https://kaizencoders.com/docs/update-urls/changelog).
 
 == Changelog ==
+
+= 1.5.5 - 2026-12-16 =
+
+* Update: WordPress 7.2 compatibility.
 
 = 1.5.4 - 2026-11-24 =
 
